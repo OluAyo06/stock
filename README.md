@@ -1,6 +1,6 @@
 ---
 
-# 📈 **Stock Price Analysis & Prediction – Dangote Cement**
+# 📈 **Stock Price Analysis & Prediction**
 
 ## 📌 **Project Overview**
 
